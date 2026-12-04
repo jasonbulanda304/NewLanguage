@@ -1,6 +1,6 @@
 # NewLanguage
 
-Site statique d'apprentissage des langues réalisé avec **HTML5**, **Bootstrap 5** et **CSS** (sans JavaScript).
+Site statique d'apprentissage des langues réalisé avec HTML5, Bootstrap  et CSS
 
 ## Structure du projet
 
