@@ -1,0 +1,84 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+  margin: 0;
+}
+
+
+.entete {
+  background-color: #1e3a8a;
+}
+
+.entete .nav-link {
+  color: #ffffff;
+  border-radius: 6px;
+}
+
+.entete .nav-link:hover,
+.entete .nav-link.active {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+
+.banniere {
+  background-color: #e0f2fe;
+  padding: 50px 0;
+  border-bottom: 2px solid #bae6fd;
+}
+
+
+.titre-section {
+  color: #1e3a8a;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+
+.card {
+  border: 1px solid #dee2e6;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.card:hover {
+  border-color: #2563eb;
+}
+
+
+.btn-principal {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  border: none;
+}
+
+.btn-principal:hover {
+  background-color: #1d4ed8;
+  color: #ffffff;
+}
+
+
+.pied-page {
+  background-color: #1e293b;
+  color: #e2e8f0;
+  padding: 25px 0;
+  margin-top: 50px;
+}
+
+.pied-page a {
+  color: #93c5fd;
+  text-decoration: none;
+}
+
+.pied-page a:hover {
+  text-decoration: underline;
+}
+
+
+@media (max-width: 768px) {
+  .banniere {
+    padding: 30px 0;
+    text-align: center;
+  }
+}
